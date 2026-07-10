@@ -1,0 +1,3 @@
+# Architecture Plan
+
+We will build a clean, minimalist single-page React portfolio for Jhon Doe, targeting freelance clients. The architecture will consist of a main container holding a series of functional sections: a Hero section introducing Jhon as a web developer and freelancer, an AboutMe section detailing his background, a TechStack section showcasing his technical skills visually, and a Footer section providing contact information. We will use a functional component approach with React hooks, styling with a minimalist CSS framework or clean custom CSS to maintain a sleek, professional appearance.

@@ -1,0 +1,6 @@
+- [x] Build Hero component (Introduction and Title)
+- [x] Build AboutMe component (Personal background and freelance focus)
+- [x] Build TechStack component (List of web development technologies)
+- [x] Build Footer component (Contact links and call-to-action)
+- [x] Integrate components into main App layout
+- [x] Add unit tests for components
