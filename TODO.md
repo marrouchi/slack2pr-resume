@@ -1,0 +1,5 @@
+- [x] Build BioComponent
+- [x] Build ProjectsComponent
+- [x] Build ContactComponent
+- [x] Build LandingPage (App wrapper)
+- [x] Add unit tests for all components
