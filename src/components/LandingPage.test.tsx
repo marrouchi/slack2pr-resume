@@ -21,5 +21,6 @@ describe('LandingPage', () => {
     expect(screen.getByText("Hi, I'm Jhon Doe.")).toBeInTheDocument(); // Bio
     expect(screen.getByText("Selected Projects")).toBeInTheDocument(); // Projects
     expect(screen.getByText("Get in Touch")).toBeInTheDocument(); // Contact
+    expect(screen.getByText("Subscribe to my Newsletter")).toBeInTheDocument(); // Footer
   });
 });

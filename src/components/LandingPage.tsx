@@ -2,6 +2,7 @@ import React from 'react';
 import BioComponent from './BioComponent';
 import ProjectsComponent from './ProjectsComponent';
 import ContactComponent from './ContactComponent';
+import FooterComponent from './FooterComponent';
 
 const LandingPage: React.FC = () => {
   return (
@@ -21,9 +22,7 @@ const LandingPage: React.FC = () => {
         <ContactComponent />
       </main>
 
-      <footer className="py-8 text-center text-gray-500 text-sm border-t border-gray-100">
-        <p>© {new Date().getFullYear()} Jhon Doe. All rights reserved.</p>
-      </footer>
+      <FooterComponent />
     </div>
   );
 };
