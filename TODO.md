@@ -3,3 +3,6 @@
 - [x] Build ContactComponent
 - [x] Build LandingPage (App wrapper)
 - [x] Add unit tests for all components
+- [x] Build FooterComponent (Newsletter form with success state)
+- [x] Update LandingPage to include FooterComponent
+- [x] Add unit tests for FooterComponent and updated LandingPage
